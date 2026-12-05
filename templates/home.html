@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero p-5 rounded-4 mb-4"><h1 class="display-5 fw-bold">Every campus event, one place.</h1>
+<p class="lead">Discover workshops, technical events, cultural fests and more.</p><a class="btn btn-light btn-lg" href="{{ url_for('events') }}">Explore events</a></section>
+<h2 class="mb-3">Upcoming events</h2><div class="row g-3">
+{% for e in events %}<div class="col-md-4"><div class="card h-100 shadow-sm"><div class="card-body">
+<h5>{{ e.title }}</h5><p>{{ e.description|truncate(110) }}</p><p class="text-secondary">{{ e.event_date }} · {{ e.venue }}</p>
+<a class="btn btn-primary" href="{{ url_for('event_detail',event_id=e.event_id) }}">View details</a>
+</div></div></div>{% else %}<p>No upcoming events published yet.</p>{% endfor %}</div>{% endblock %}

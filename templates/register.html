@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}<div class="form-card"><h2>Create account</h2><form method="post">
+<label class="form-label">Full name</label><input class="form-control mb-2" name="name" required>
+<label class="form-label">Email</label><input class="form-control mb-2" type="email" name="email" required>
+<label class="form-label">Password</label><input class="form-control mb-2" type="password" name="password" minlength="8" required>
+<label class="form-label">Role</label><select class="form-select mb-2" name="role"><option value="student">Student</option><option value="faculty">Faculty</option></select>
+<label class="form-label">Department</label><select class="form-select mb-2" name="department_id"><option value="">Select department</option>{% for d in departments %}<option value="{{ d.department_id }}">{{ d.department_name }}</option>{% endfor %}</select>
+<label class="form-label">USN (students)</label><input class="form-control mb-3" name="usn">
+<button class="btn btn-primary w-100">Create account</button></form><small class="text-secondary">Admin accounts must be created securely by an existing administrator.</small></div>{% endblock %}

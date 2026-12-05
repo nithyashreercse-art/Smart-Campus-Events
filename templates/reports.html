@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block content %}<h2>Event analytics</h2><div class="row g-3">{% for k,v in stats.items() %}<div class="col-6 col-md"><div class="stat"><div class="text-secondary">{{ k }}</div><div class="display-6">{{ v }}</div></div></div>{% endfor %}</div>
+<h4 class="mt-4">Event registrations</h4><table class="table table-striped"><tr><th>Event</th><th>Registrations</th></tr>{% for p in popular %}<tr><td>{{ p.title }}</td><td>{{ p.total }}</td></tr>{% endfor %}</table>{% endblock %}

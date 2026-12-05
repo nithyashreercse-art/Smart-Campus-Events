@@ -1,0 +1,187 @@
+/* SMART CAMPUS - NATURE THEME */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    color: #173D2B;
+
+    background-image:
+        linear-gradient(
+            rgba(241, 247, 240, 0.15),
+            rgba(241, 247, 240, 0.15)
+        ),
+        url("https://tse2.mm.bing.net/th/id/OIP._6nzqMsU3GploSw4KOfQkgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #164E3B !important;
+}
+
+.navbar-brand,
+.navbar a,
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+/* Main Container */
+
+.container {
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(4px);
+}
+
+/* Welcome Section */
+
+.hero-content,
+.welcome-section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 700px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Welcome Heading */
+
+.hero-content h1,
+.welcome-section h1,
+h1 {
+    color: #0B4A34 !important;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+/* Dashboard Text */
+
+.hero-content p,
+.welcome-section p,
+.hero-content span,
+.welcome-section span,
+.text-muted,
+small {
+    color: #173D2B !important;
+    font-size: 18px;
+    font-weight: 600;
+    opacity: 1 !important;
+}
+
+/* Event Count */
+
+.hero-content .count,
+.welcome-section .count {
+    font-size: 45px;
+    font-weight: 800;
+    color: #0A4D34 !important;
+}
+
+/* Cards */
+
+.card {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid #DDE8E0;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(22, 78, 59, 0.1);
+    color: #173D2B;
+}
+
+/* Headings */
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #123D2B !important;
+    font-weight: 700;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background-color: #27845B;
+    border-color: #27845B;
+    border-radius: 8px;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #164E3B;
+    border-color: #164E3B;
+}
+
+/* Forms */
+
+.form-control,
+.form-select {
+    background: white;
+    border: 1px solid #C9DDCD;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(39, 132, 91, 0.25);
+    border-color: #27845B;
+}
+
+/* Tables */
+
+.table {
+    --bs-table-bg: rgba(255, 255, 255, 0.96);
+    --bs-table-color: #173D2B;
+    --bs-table-border-color: #DDE8E0;
+}
+
+.table thead th {
+    color: #123D2B;
+    font-weight: 700;
+}
+
+/* Notifications */
+
+.alert {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    color: #173D2B;
+}
+
+/* Links */
+
+a {
+    color: #27845B;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #164E3B;
+}
+
+/* Extra visibility fix */
+
+.dashboard-header,
+.welcome-text {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+/* Faculty Dashboard text */
+
+.dashboard-header p,
+.welcome-text p {
+    color: #173D2B !important;
+    font-weight: 600;
+}

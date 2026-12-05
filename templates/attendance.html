@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}<div class="form-card wide"><h2>Scan event attendance QR</h2>
+<p>Allow camera access, scan the student's QR pass, then submit the token for verification.</p>
+<div id="reader" style="max-width:500px"></div>
+<form id="scanForm" class="mt-3"><label class="form-label">QR token</label><input id="token" class="form-control mb-2" required><button class="btn btn-primary">Verify and mark attendance</button></form>
+<div id="result" class="mt-3"></div></div>{% endblock %}
+{% block scripts %}<script src="https://unpkg.com/html5-qrcode"></script><script src="{{ url_for('static',filename='js/scanner.js') }}"></script>{% endblock %}

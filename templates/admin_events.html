@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<h2>Event approval queue</h2><div class="table-responsive"><table class="table table-bordered align-middle"><tr><th>Event</th><th>Creator</th><th>Date</th><th>Status</th><th>Action</th></tr>
+{% for e in events %}<tr><td>{{ e.title }}</td><td>{{ e.creator }}</td><td>{{ e.event_date }}</td><td>{{ e.status }}</td><td>{% if e.status=='pending' %}
+<form class="d-inline" method="post" action="{{ url_for('event_decision',event_id=e.event_id,action='approve') }}"><button class="btn btn-success btn-sm">Approve</button></form>
+<form class="d-inline" method="post" action="{{ url_for('event_decision',event_id=e.event_id,action='reject') }}"><button class="btn btn-danger btn-sm">Reject</button></form>{% endif %}</td></tr>{% endfor %}</table></div>{% endblock %}

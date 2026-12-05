@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<h2>My registrations and QR passes</h2>
+{% for r in registrations %}<div class="card mb-3"><div class="card-body row align-items-center"><div class="col-md-8"><h5>{{ r.title }}</h5><p>{{ r.event_date }} · {{ r.venue }} · {{ r.status }}</p>
+{% if r.status=='registered' %}<a class="btn btn-outline-success btn-sm" href="{{ url_for('certificate',registration_id=r.registration_id) }}">Download certificate (after attendance)</a>{% endif %}</div>
+<div class="col-md-4 text-center"><img width="140" src="{{ url_for('qr_image',registration_id=r.registration_id) }}" alt="Registration QR"><div><small>Show this QR at the event</small></div></div></div></div>
+{% else %}<p>You have not registered for any events.</p>{% endfor %}{% endblock %}

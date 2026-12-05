@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}<div class="form-card wide"><h2>Create event proposal</h2><form method="post">
+<label class="form-label">Event title</label><input class="form-control mb-2" name="title" required>
+<label class="form-label">Description</label><textarea class="form-control mb-2" name="description" rows="4"></textarea>
+<div class="row"><div class="col"><label class="form-label">Event date</label><input class="form-control mb-2" type="date" name="event_date" required></div><div class="col"><label class="form-label">Start time</label><input class="form-control mb-2" type="time" name="start_time"></div></div>
+<label class="form-label">Venue</label><input class="form-control mb-2" name="venue" required>
+<div class="row"><div class="col"><label class="form-label">Maximum participants</label><input class="form-control mb-3" type="number" min="1" name="max_participants" required></div><div class="col"><label class="form-label">Registration deadline</label><input class="form-control mb-3" type="date" name="registration_deadline" required></div></div>
+<button class="btn btn-primary">Submit proposal</button></form></div>{% endblock %}
